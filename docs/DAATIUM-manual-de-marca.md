@@ -116,6 +116,7 @@ Movimento é bem-vindo, mas sempre decorativo e desligável. Nenhum conteúdo de
 
 - **Sempre preto e branco.** Retratos e fotos de palco.
 - **Receita (retrato sobre papel):** converter com peso no canal vermelho (`0,50 R + 0,38 G + 0,12 B`), normalizar entre os percentis 0,5 e 99,5, aplicar gamma 1,25, mapear para o intervalo 14 a 240, curva S leve. Resultado com pretos reais e camisa sem estourar.
+- **Brilho na pele:** comprimir só os realces do rosto e pescoço (máscara suave), preservando a textura. Nunca borrar a pele.
 - **Fotos de palco** (escuras na origem): autocontraste e remapeamento do ponto de preto para 66, de modo a não pesar sobre o papel.
 - Proporção do retrato: 4:5. Sem cantos arredondados. Moldura de 2 px tinta.
 - Sempre renomear o arquivo ao trocar a imagem (`_v2`, `_v3`) para furar cache.

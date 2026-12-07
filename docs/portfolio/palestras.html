@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Portfólio de palestras · Mário Almeida</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@page{size:1280px 720px;margin:0}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--papel:#F7F6F1;--tinta:#121419;--cobalto:#2B32FF;--luz:#7C82FF;--neu:#5A5E6B;--neu-esc:#9CA1B0;--linha:rgba(18,20,25,.16)}
+body{font-family:'Archivo',sans-serif;color:var(--tinta)}
+a{color:inherit;text-decoration:none}
+.p{width:1280px;height:720px;overflow:hidden;background:var(--papel);padding:40px 72px 32px;display:flex;flex-direction:column;break-after:page}
+.p:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center}
+header{padding-bottom:18px;border-bottom:2px solid var(--tinta)}
+.marca{display:flex;align-items:center;gap:10px;font-weight:800;font-stretch:118%;font-size:18px}
+.marca svg{width:20px;height:23px;fill:currentColor}
+.rot,footer,.meta,.tag,dt,.num,.quem,.cred,cite,.qr span{font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.12em}
+.rot{font-size:12px;color:var(--cobalto)}
+footer{font-size:10.5px;color:var(--neu)}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+h1,h2{font-weight:900;font-stretch:118%;text-transform:uppercase;letter-spacing:-.025em}
+h1{font-size:78px;line-height:1}
+h2{font-size:42px;line-height:1.05;margin-bottom:28px}
+.o{color:var(--cobalto)}
+.hl{background:var(--cobalto);color:var(--papel);display:inline-block;padding:0 .16em;transform:rotate(-1.2deg)}
+.sub{font-size:26px;margin-top:34px}
+.meta{font-size:12px;color:var(--neu);margin-top:22px;line-height:1.8}
+.linha{display:grid;grid-template-columns:60px 1fr 270px;gap:24px;padding:24px 0;border-top:1px solid var(--linha);align-items:start}
+.num{font-size:14px;color:var(--cobalto);padding-top:6px}
+.linha h3{font-size:30px;font-weight:700;letter-spacing:-.02em;margin-bottom:6px}
+.linha p{font-size:17px;color:var(--neu)}
+.quem{font-size:11px;color:var(--neu);line-height:1.8;padding-top:8px}
+.duas{display:grid;grid-template-columns:540px 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--cobalto);color:var(--papel);font-size:11px;padding:6px 12px;transform:rotate(-1.2deg);margin-bottom:22px}
+h2.nome{text-wrap:balance;text-transform:none;font-stretch:100%;font-weight:800;font-size:56px;line-height:1.04;margin-bottom:24px}
+.lead{font-size:23px;line-height:1.4}
+dl>div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--linha)}
+dt{font-size:11px;color:var(--cobalto);padding-top:4px;line-height:1.6}
+dd{font-size:17px;line-height:1.5}
+dl.larga>div{grid-template-columns:220px 1fr;padding:19px 0}
+dl.larga dd{font-size:21px}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fotos img{width:100%;height:360px;object-fit:cover;filter:grayscale(1)}
+.bio{display:grid;grid-template-columns:400px 1fr;gap:64px;align-items:center}
+.bio>img{width:400px;height:500px;object-fit:cover;border:2px solid var(--tinta)}
+.cred{font-size:12px;line-height:2;margin-bottom:14px}
+.cred.ant{color:var(--neu)}
+.txt{font-size:19px;line-height:1.55;margin-top:14px;max-width:640px}
+.deps{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+blockquote{border-top:2px solid var(--tinta);padding:20px 0 22px}
+blockquote p{font-size:17px;line-height:1.5}
+cite{display:block;font-style:normal;font-size:10.5px;color:var(--neu);margin-top:12px}
+cite b{color:var(--tinta);margin-right:12px}
+.logos{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid var(--linha);border-left:1px solid var(--linha)}
+.logos div{height:96px;display:flex;align-items:center;justify-content:center;padding:18px;border-right:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.logos img{max-width:100%;max-height:46px;filter:grayscale(1)}
+.fim{display:flex;justify-content:space-between;align-items:center}
+.contato{font-size:20px;line-height:1.9;margin-top:34px}
+.btn{display:inline-block;background:var(--cobalto);color:var(--papel);font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:6px 26px}
+.qr{background:var(--papel);color:var(--tinta);padding:20px;text-align:center}
+.qr img{width:230px;height:230px;display:block;image-rendering:pixelated}
+.qr span{font-size:11px;display:block;margin-top:12px}
+.tinta{background:var(--tinta);color:var(--papel)}
+.tinta h1 .o{color:var(--luz)}
+.tinta header{border-color:var(--papel)}
+.tinta .rot,.tinta dt,.tinta .num{color:var(--luz)}
+.tinta footer{color:var(--neu-esc)}
+.tinta dl>div{border-color:rgba(247,246,241,.25)}
+.capa h1{font-size:84px}
+</style></head><body><section class="p capa"><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Mário Almeida</span></header>
+<main>
+<h1>Palestras sobre<br><span class="o">IA,</span> decisão<br>e <span class="hl">liderança</span></h1>
+<p class="sub">Para convenções, conselhos e diretorias.</p>
+<p class="meta">Mário Almeida · 300+ palestras · 30 anos entre varejo, finanças e tecnologia</p></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 01</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Visão geral</span></header>
+<main><h2>Três palestras</h2><div class="indice"><div class="linha"><span class="num">01</span><div><h3>A IA acelera. Para onde?</h3><p>A empresa adota IA mais rápido do que decide para quê.</p></div><span class="quem">Liderança e eventos executivos</span></div><div class="linha"><span class="num">02</span><div><h3>O board à prova de IA</h3><p>Tecnologia virou pauta de capital e risco, e o conselho não tem repertório para questionar.</p></div><span class="quem">Conselhos e acionistas</span></div><div class="linha"><span class="num">03</span><div><h3>Todo mundo virou gestor</h3><p>A IA vai redesenhar o organograma com ou sem planejamento.</p></div><span class="quem">RH e liderança</span></div></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 02</span></footer></section><section class="p tinta"><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Palestra 01 de 03</span></header>
+<main>
+<div class="duas"><div class="esq"><span class="tag">Palestra-assinatura</span><h2 class="nome">A IA acelera. Para onde?</h2><p class="lead">Antes de decidir onde usar IA, é preciso saber o que a sua empresa está amplificando.</p></div>
+<dl><div><dt>O que aborda</dt><dd>Os dados recentes sobre IA ao lado da pergunta que os clássicos passaram 2.400 anos refinando. Velocidade virou commodity; direção virou o ativo escasso.</dd></div>
+<div><dt>A plateia sai com</dt><dd>Um critério para decidir onde usar IA e onde não usar.</dd></div>
+<div><dt>Indicada para</dt><dd>Convenções de liderança e eventos executivos</dd></div>
+<div><dt>Formato</dt><dd>45 a 60 minutos, mais 20 de perguntas. Presencial ou online.</dd></div></dl></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 03</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Palestra 02 de 03</span></header>
+<main>
+<div class="duas"><div class="esq"><span class="tag">Governança</span><h2 class="nome">O board à prova de IA</h2><p class="lead">Conselhos aprovam hoje propostas de tecnologia que não sabem interrogar.</p></div>
+<dl><div><dt>O que aborda</dt><dd>Repertório de governança para decisões com IA dentro: capital, risco e competitividade.</dd></div>
+<div><dt>A plateia sai com</dt><dd>As perguntas certas a fazer, as respostas a exigir e os sinais de alerta em qualquer proposta com IA.</dd></div>
+<div><dt>Indicada para</dt><dd>Conselhos, acionistas e formação de conselheiros</dd></div>
+<div><dt>Formato</dt><dd>45 a 60 minutos, mais 20 de perguntas. Presencial ou online.</dd></div></dl></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 04</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Palestra 03 de 03</span></header>
+<main>
+<div class="duas"><div class="esq"><span class="tag">Liderança e estrutura</span><h2 class="nome">Todo mundo virou gestor</h2><p class="lead">Um profissional com agentes de IA entrega o que era de um time.</p></div>
+<dl><div><dt>O que aborda</dt><dd>O que muda em hierarquia, carreira e no próprio significado de liderar quando cada pessoa coordena agentes.</dd></div>
+<div><dt>A plateia sai com</dt><dd>Um mapa de como a IA muda hierarquia, carreira e liderança, e o que decidir agora.</dd></div>
+<div><dt>Indicada para</dt><dd>RH estratégico e convenções de liderança</dd></div>
+<div><dt>Formato</dt><dd>45 a 60 minutos, mais 20 de perguntas. Presencial ou online.</dd></div></dl></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 05</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">No palco</span></header>
+<main><h2>300+ palestras</h2>
+<div class="fotos"><img src="palco1.jpg"><img src="palco2.jpg"><img src="palco3.jpg"></div>
+<p class="meta">Google · NRF Retail's Big Show · TV Senado · Amcham · CNI · Sebrae · Cubo Itaú · Brasscom · FBN</p></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 06</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Quem</span></header>
+<main><div class="bio"><img src="../../assets/MarioAlmeida_portrait_v4.jpg">
+<div><h2>Mário Almeida</h2>
+<p class="cred">Head of Business Development &amp; Strategic Partners · Grupo Alun<br>Professor · Alura Empresas</p>
+<p class="cred ant">C-Level · TOTVS / Grupo SEB / XP Investimentos<br>Co-fundador · Abstartups<br>Fundador com exit</p>
+<p class="txt">Trinta anos entre varejo, finanças e tecnologia. Começou gerente de restaurante aos vinte anos. Na DAATIUM, trabalha a pergunta que ninguém está fazendo: não o que a tecnologia consegue fazer, mas o que vale a pena fazer com ela.</p></div></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 07</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Depoimentos</span></header>
+<main><h2>Quem já trabalhou comigo</h2><div class="deps"><blockquote><p>"Mário possui uma combinação rara de profunda expertise técnica e pensamento crítico. Sua capacidade de conectar ideias complexas a aplicações práticas de negócio o torna um mentor excepcional."</p><cite><b>André Rabelo</b>Head Growth · iFood</cite></blockquote><blockquote><p>"A contribuição do Mário foi de altíssimo valor para o amadurecimento da CNP em decisões de tecnologia e estratégia de dados. A leitura sênior e independente que ele trouxe para discussões críticas acelerou a maturidade da companhia."</p><cite><b>Sany Silveira</b>CEO · CNP Seguros Holding Brasil</cite></blockquote><blockquote><p>"O Mário trouxe ao Grupo SEB a leitura estratégica que faltava em dados e tecnologia. Construiu uma estratégia que virou referência interna sobre como a companhia decide onde investir nessas áreas."</p><cite><b>Thamila Zaher</b>CEO · Grupo SEB / Maple Bear</cite></blockquote><blockquote><p>"O trabalho do Mário foi fundamental para termos uma leitura fina sobre onde investir em tecnologia e dados, o que priorizar, e como executar de forma prática e orientada a resultado."</p><cite><b>Arthur Trauczynski</b>Co-CEO · Global Vita Sports / FSX Participações</cite></blockquote></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 08</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Clientes</span></header>
+<main><h2>Clientes</h2><div class="logos"><div><img src="../../assets/logos/novartis.png" alt="Novartis"></div><div><img src="../../assets/logos/grupo-seb.png" alt="Grupo SEB"></div><div><img src="../../assets/logos/caixa-seguradora.png" alt="Caixa Seguradora"></div><div><img src="../../assets/logos/cnp-holding.png" alt="CNP Holding"></div><div><img src="../../assets/logos/sonda.png" alt="Sonda"></div><div><img src="../../assets/logos/grupo-protege.png" alt="Grupo Protege"></div><div><img src="../../assets/logos/protege-cash.svg" alt="Protege Cash"></div><div><img src="../../assets/logos/alun-business.svg" alt="Alun Business"></div><div><img src="../../assets/logos/soul-parques.png" alt="Soul Parques"></div><div><img src="../../assets/logos/grupo-cometa.png" alt="Grupo Cometa"></div><div><img src="../../assets/logos/softplan.png" alt="Softplan"></div><div><img src="../../assets/logos/cnp-seguradora.png" alt="CNP Seguradora"></div><div><img src="../../assets/logos/link-school.png" alt="Link School"></div><div><img src="../../assets/logos/bx.png" alt="BX"></div><div><img src="../../assets/logos/upmat.png" alt="UpMat"></div><div><img src="../../assets/logos/estimulo.png" alt="Estímulo"></div><div><img src="../../assets/logos/global-vita.png" alt="Global Vita"></div><div><img src="../../assets/logos/cei.png" alt="CEI"></div><div><img src="../../assets/logos/city.png" alt="City"></div><div><img src="../../assets/logos/reed.png" alt="Reed Exhibitions"></div><div><img src="../../assets/logos/estancia-bahia.png" alt="Estância Bahia"></div><div><img src="../../assets/logos/machado-meyer.png" alt="Machado Meyer"></div><div><img src="../../assets/logos/finpec.png" alt="FINPEC"></div><div><img src="../../assets/logos/lyga.png" alt="Lyga"></div><div><img src="../../assets/logos/serena.png" alt="Serena"></div><div><img src="../../assets/logos/tenda.png" alt="Tenda"></div><div><img src="../../assets/logos/milkpoint.png" alt="MilkPoint Ventures"></div></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 09</span></footer></section><section class="p "><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Contratação</span></header>
+<main><h2>Como funciona</h2><dl class="larga"><div><dt>Conversa</dt><dd>Alinhamento sobre público, momento da empresa e objetivo do evento.</dd></div><div><dt>Ajuste</dt><dd>O conteúdo é adaptado ao público e ao objetivo.</dd></div><div><dt>Duração</dt><dd>45 a 60 minutos de conteúdo, mais 20 de perguntas.</dd></div><div><dt>Alcance</dt><dd>Presencial em todo o país ou online. Keynotes, workshops e painéis.</dd></div><div><dt>Sob medida</dt><dd>Palestras dedicadas, construídas para o desafio da empresa.</dd></div></dl></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 10</span></footer></section><section class="p tinta"><header><div class="marca"><svg viewBox="27.8 143.6 76.1 87.8">
+      <path fill-rule="evenodd" d="M 65.816406 224.707031 L 49.707031 215.40625 L 33.59375 206.105469 L 33.59375 168.902344 L 49.707031 159.59375 L 65.816406 150.296875 L 81.917969 159.59375 L 98.03125 168.902344 L 98.03125 206.105469 L 81.917969 215.40625 Z M 103.820312 187.503906 L 103.820312 165.554688 L 84.816406 154.585938 L 65.816406 143.613281 L 46.808594 154.585938 L 27.804688 165.554688 L 27.804688 209.445312 L 46.808594 220.414062 L 65.816406 231.394531 L 84.816406 220.414062 L 103.820312 209.445312 Z M 103.820312 187.503906"/>
+      <circle cx="65.816" cy="187.504" r="22.961"/>
+    </svg><span>DAATIUM</span></div><span class="rot">Contato</span></header>
+<main><div class="fim"><div><h1>Vamos <span class="o">conversar</span></h1>
+<p class="contato"><a href="https://calendar.app.google/qFcKdW56ehzAnmnGA" class="btn">Consultar agenda</a></p>
+<p class="contato"><a href="mailto:mario@daatium.com">mario@daatium.com</a><br><a href="https://www.daatium.com">daatium.com</a><br><a href="https://www.linkedin.com/in/mralmeida">linkedin.com/in/mralmeida</a></p></div>
+<a href="https://calendar.app.google/qFcKdW56ehzAnmnGA" class="qr"><img src="qr.png"><span>Agenda para eventos</span></a></div></main><footer><span>Portfólio de palestras 2027</span><span>daatium.com · 11</span></footer></section></body></html>
