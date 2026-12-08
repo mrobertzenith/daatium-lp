@@ -31,6 +31,8 @@ DAATIUM é a plataforma pessoal de Mário Almeida em três frentes: **palestras,
 
 Duas famílias. Não existe terceira.
 
+Única exceção: o nome da newsletter, "Métis", em Noto Serif peso 300, caixa alta e baixa, usado apenas como assinatura dela. Subtítulo: "Uma newsletter sobre Filosofia da Tecnologia e as decisões que continuam sendo suas."
+
 | Voz | Família | Uso |
 |---|---|---|
 | **Manchete** | **Archivo**, eixo de largura **118%**, peso **900** (wordmark 800) | Wordmark, hero, títulos curtos de seção, números grandes, CTA |
