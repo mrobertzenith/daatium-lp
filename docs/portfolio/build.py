@@ -63,7 +63,8 @@ pagina('Quem', f'''<div class="bio"><img src="{A}/MarioAlmeida_portrait_v4.jpg">
 <div><h2>Mário Almeida</h2>
 <p class="cred">Head of Business Development &amp; Strategic Partners · Grupo Alun<br>Professor · ALUN Business</p>
 <p class="cred ant">C-Level · TOTVS / Grupo SEB / XP Investimentos<br>Co-fundador · Abstartups<br>Fundador com exit</p>
-<p class="txt">Trinta anos entre varejo, finanças e tecnologia. Começou gerente de restaurante aos vinte anos. Na DAATIUM, trabalha a pergunta que ninguém está fazendo: não o que a tecnologia consegue fazer, mas o que vale a pena fazer com ela.</p></div></div>''')
+<p class="cred ant">Pós-graduação em Filosofia Contemporânea · PUC-Rio · em curso<br>Graduação em Inteligência Artificial · FIAP</p>
+<p class="txt">Começou aos vinte anos como gerente de restaurante e chegou a C-Level na TOTVS, no Grupo SEB e na XP Investimentos. É graduado em Inteligência Artificial pela FIAP e faz pós-graduação em Filosofia Contemporânea na PUC-Rio. Nas palestras, discute o que a tecnologia consegue fazer e o que vale a pena fazer com ela.</p></div></div>''')
 
 # depoimentos: texto copiado do site, sem alteração
 deps = re.findall(r'<div class="quote">.*?<p>(.*?)</p>\s*<footer><div class="who">(.*?)</div><div class="role">(.*?)</div>', index, re.S)
