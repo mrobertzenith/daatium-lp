@@ -97,7 +97,10 @@ Não faz parte do sistema. A identidade anterior (Newsreader) usava itálico; es
 - **Símbolo:** hexágono com núcleo circular. Geometria canônica imutável (viewBox `27.8 143.6 76.1 87.8`; arquivos em `assets/brand/v3/simbolo_*.svg`). Sempre monocromático, na cor do texto do contexto (tinta sobre papel, papel sobre tinta).
 - **Wordmark:** **DAATIUM** em Archivo largura 118%, peso 800, caixa alta, tracking -1%.
 - **Logo completo:** símbolo + wordmark lado a lado, símbolo à esquerda, espaço entre eles igual a 0,35 da altura do símbolo.
-- **Uso:** em qualquer peça, documento, apresentação ou cabeçalho o logo é sempre o **completo** (símbolo + wordmark). Nunca o wordmark sozinho. O símbolo isolado só em favicon e avatar de rede social.
+- **Regra de uso (vale para toda peça, de qualquer pessoa ou ferramenta):**
+  1. **O hexágono sozinho é a rubrica da marca.** Pode assinar, ocupar avatar e favicon e ficar sobreposto a capas (como o logo quadrado do LinkedIn sobre a capa da página). Nunca é desenhado à mão nem recolorido; vem dos arquivos `simbolo_*`.
+  2. **O nome DAATIUM escrito, como marca gráfica, nunca aparece sozinho.** Sempre o logo completo: símbolo e wordmark lado a lado. Isso vale para cabeçalhos, capas, rodapés de documento, apresentações, PDFs, imagens de compartilhamento e assinaturas.
+  3. Não é logo: "DAATIUM" ou "daatium.com" em rótulo mono, URL, texto corrido ("Daatium") e linha de contato. São texto, não marca.
 - **Área de respiro:** a altura do núcleo circular do símbolo, em todos os lados.
 - **Tamanho mínimo:** símbolo 16 px (digital) ou 6 mm (impresso); logo completo 90 px de largura.
 - **Favicon:** `assets/favicon/` (16, 32, 48, 180, 512), símbolo papel sobre fundo tinta.
@@ -199,6 +202,7 @@ Os itens abaixo não valem mais e não devem ser usados como referência de esti
 6. Zero travessões, exclamações, emojis e preços no texto próprio?
 7. Nenhuma cor ou fonte da lista de aposentadas?
 8. Arquivo de imagem renomeado se substituiu um existente?
+9. O nome DAATIUM aparece como logo completo (símbolo + wordmark), nunca o wordmark sozinho? O hexágono só como rubrica, avatar ou favicon?
 
 ## 13. Histórico
 

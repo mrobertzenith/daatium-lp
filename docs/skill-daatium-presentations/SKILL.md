@@ -64,12 +64,11 @@ Leia `references/brand.md` (tokens e regras) e `references/layouts.md` (tipos de
    exclamações, emojis e preços; nenhuma cor ou fonte aposentada; dados com fonte no rodapé em mono.
 6. Entregar o PPTX. Se pedirem PDF, exportar pelo PowerPoint (fontes instaladas) ou pelo Chrome.
 
-## Logo: sempre completo
+## Logo: regra de uso
 
-Em todo slide, capa, documento ou cabeçalho o logo é **completo**: símbolo (hexágono com núcleo circular) e
-wordmark "DAATIUM" lado a lado, com espaço entre eles de 0,35 da altura do símbolo. Nunca o wordmark sozinho e
-nunca o hexágono sozinho nem desenhado à mão. Use `logo_completo()` da biblioteca. O símbolo isolado só existe
-em espaços quadrados pequenos (favicon e avatar de rede social).
+- **Hexágono sozinho = rubrica da marca.** Vale como assinatura, avatar, favicon ou elemento sobreposto. Só dos arquivos `assets/simbolo_*`; nunca desenhado à mão.
+- **O nome DAATIUM como marca gráfica nunca aparece sozinho.** Em todo slide, capa e cabeçalho o logo é completo: símbolo e wordmark lado a lado, espaço de 0,35 da altura do símbolo. Use `logo_completo()` da biblioteca.
+- "DAATIUM" ou "daatium.com" em rótulo mono, URL e linha de contato é texto, não logo.
 
 ## Estrutura de cada slide
 
