@@ -102,7 +102,7 @@ Não faz parte do sistema. A identidade anterior (Newsreader) usava itálico; es
 - **Favicon:** `assets/favicon/` (16, 32, 48, 180, 512), símbolo papel sobre fundo tinta.
 - **Proibido:** colorir o símbolo de cobalto, inclinar, aplicar sombra ou gradiente, trocar a fonte do wordmark, usar os logos antigos (azul, dourado, Newsreader).
 
-> Atenção: os arquivos `logo_*.svg` e `assinatura_*.svg` em `assets/brand/v3/` trazem o wordmark antigo em Newsreader e estão **obsoletos**. Valem apenas os `simbolo_*.svg` e os favicons. O logo completo deve ser montado com o símbolo mais o wordmark em Archivo, como no site.
+> Os logos completos antigos (wordmark Newsreader) foram apagados do repositório em dezembro de 2026; ficam só os `simbolo_*.svg` e os favicons. O logo completo deve ser montado com o símbolo mais o wordmark em Archivo, como no site.
 
 ## 6. Dispositivos gráficos
 
@@ -182,7 +182,7 @@ Os itens abaixo não valem mais e não devem ser usados como referência de esti
 - `daatium-identidade-v3.md`, `daatium-costura.html`, `daatium-sistema-apresentacoes-v3.md`, `daatium-project-instructions-v3.md`, `prompt-code-lp-costura.md` e `daatium_qa.py` (A COSTURA, em `/Users/ma/Downloads/DAATIUM-v3 2/docs/`).
 - `_materiais/DAATIUM_Brand_Guide.pdf`, `DAATIUM_Template.pptx`, `DAATIUM_TEASER_v2026.pptx`, `DAATIUM_Apresentacao_2026.pptx`, `DAATIUM_Clientes_Slide.pptx` e `daatium-presentation-template.html` (identidade azul).
 - `PortfolioPalestras_2026_v3.pdf` e `palestras.pdf` (A COSTURA, a regenerar).
-- Logos completos em `assets/brand/v3/logo_*` e `assinatura_*` (wordmark Newsreader).
+- Logos completos antigos (wordmark Newsreader): apagados de `assets/`; só no histórico do Git.
 - A skill de apresentações `daatium-presentations`, se ainda aponta para a paleta azul ou dourada: precisa ser atualizada com as seções 3, 4 e 10 deste manual.
 - Cores aposentadas (não podem reaparecer em nenhum arquivo): `#004AAD`, `#C2A260`, `#8A744A`, `#7A6336`, `#EFE8D8`, `#131109`, `#524A3B`, `#E4DCC8`, `#B9B2A1`, `#A79C85`, `#1C1910`, `#ECEDEA`, `#4B4F52`, `#98A1A7`, `#227586`. Fontes aposentadas: Poppins, Playfair Display, Helvetica Now, Cormorant Garamond, Spectral, Frank Ruhl Libre, Newsreader, Space Grotesk.
 
