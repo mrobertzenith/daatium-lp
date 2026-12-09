@@ -156,6 +156,8 @@ Princípio: todo material é um recorte do site. Mesmas fontes, mesma paleta, me
 
 - **16:9**, fundo `papel` por padrão; `tinta` para slides de impacto (número, tese, fechamento).
 - **Fontes:** Archivo (Black, Expanded) e IBM Plex Mono precisam estar **instaladas** na máquina que abre o arquivo, ou embutidas. Sem isso o PowerPoint substitui por Arial e quebra a identidade. Alternativa segura: exportar PDF.
+- **Implementação:** `docs/skill-daatium-presentations/` (skill, biblioteca `scripts/daatium_pptx.py`) e `docs/pptx/build_decks.py`, que gera o template, a apresentação, o teaser e o slide de clientes a partir do conteúdo do site. Pré-visualização sem PowerPoint: `docs/pptx/preview.py`.
+- **Fontes em PPTX:** manchete em *Archivo Black* (equivalente instalável da Archivo 900 expandida), texto em *Archivo*, rótulos em *IBM Plex Mono*. A assinatura "Métis" entra como imagem.
 - **Tipos de slide:**
   - *Número*: valor em Archivo 900 expandida (grande), unidade em bloco cobalto invertido, fonte em mono.
   - *Tese*: uma frase em Archivo 900 caixa alta, palavra-chave em bloco cobalto.
@@ -166,7 +168,7 @@ Princípio: todo material é um recorte do site. Mesmas fontes, mesma paleta, me
 - Cobalto nunca ocupa mais de 10% do slide. Sobre fundo tinta, texto cobalto usa `cobalto-luz`.
 
 ### 10.2 PDF de portfólio de palestras
-Mesma lógica do site: capa em manchete, uma página por tema, página de números, página de palco. A versão atual (`palestras.pdf`) ainda está em A COSTURA e precisa ser regenerada neste sistema.
+Mesma lógica do site: capa em manchete, uma página por tema, página de números, página de palco. A versão vigente (`palestras.pdf`, 11 páginas) é gerada por `docs/portfolio/build.py` a partir do conteúdo do site.
 
 ### 10.3 OG e redes sociais
 - OG: 1200 x 630, fundo papel, manchete em Archivo 900 expandida caixa alta, bloco cobalto no último termo, faixa tinta inferior com a linha de superfícies em mono. Arquivo vigente: `assets/og-daatium-archivo.png`. Ao alterar, renomear.
@@ -180,10 +182,10 @@ Texto simples em Archivo ou fonte do sistema, nome em caixa alta e baixa, wordma
 Os itens abaixo não valem mais e não devem ser usados como referência de estilo:
 
 - `daatium-identidade-v3.md`, `daatium-costura.html`, `daatium-sistema-apresentacoes-v3.md`, `daatium-project-instructions-v3.md`, `prompt-code-lp-costura.md` e `daatium_qa.py` (A COSTURA, em `/Users/ma/Downloads/DAATIUM-v3 2/docs/`).
-- `_materiais/DAATIUM_Brand_Guide.pdf`, `DAATIUM_Template.pptx`, `DAATIUM_TEASER_v2026.pptx`, `DAATIUM_Apresentacao_2026.pptx`, `DAATIUM_Clientes_Slide.pptx` e `daatium-presentation-template.html` (identidade azul).
-- `PortfolioPalestras_2026_v3.pdf` e `palestras.pdf` (A COSTURA, a regenerar).
+- Em `_materiais/_arquivo_identidade_antiga/`: `DAATIUM_Brand_Guide.pdf`, `DAATIUM_Template.pptx`, `DAATIUM_TEASER_v2026.pptx`, `DAATIUM_Apresentacao_2026.pptx`, `DAATIUM_Clientes_Slide.pptx`, `daatium-presentation-template.html` e `create_deck.py` (identidade azul e posicionamento de advisory). Substituídos pelos `_v4.1` e por `DAATIUM_Manual_de_Marca_v4.1.pdf`.
+- `PortfolioPalestras_2026_v3.pdf` (A COSTURA). O `palestras.pdf` vigente já está no sistema atual.
 - Logos completos antigos (wordmark Newsreader): apagados de `assets/`; só no histórico do Git.
-- A skill de apresentações `daatium-presentations`, se ainda aponta para a paleta azul ou dourada: precisa ser atualizada com as seções 3, 4 e 10 deste manual.
+- A skill de apresentações `daatium-presentations` antiga (azul, Poppins, Playfair, "advisory"): substituída pela versão de `docs/skill-daatium-presentations/`. Se existir cópia instalada em outro lugar, reinstalar a partir da pasta do repositório.
 - Cores aposentadas (não podem reaparecer em nenhum arquivo): `#004AAD`, `#C2A260`, `#8A744A`, `#7A6336`, `#EFE8D8`, `#131109`, `#524A3B`, `#E4DCC8`, `#B9B2A1`, `#A79C85`, `#1C1910`, `#ECEDEA`, `#4B4F52`, `#98A1A7`, `#227586`. Fontes aposentadas: Poppins, Playfair Display, Helvetica Now, Cormorant Garamond, Spectral, Frank Ruhl Libre, Newsreader, Space Grotesk.
 
 ## 12. Checklist antes de publicar qualquer peça
@@ -205,3 +207,4 @@ Os itens abaixo não valem mais e não devem ser usados como referência de esti
 | 3.0 | jul/2026 | Dourado, Cormorant, tema escuro (tag `v3.0.0`) |
 | 4.0 | jul/2026 | A COSTURA: Newsreader, sem cor de marca (tag `v4.0.0`) |
 | **4.1** | **nov/2026** | **Manchete: papel, tinta e cobalto; Archivo expandida + Plex Mono; formato portfólio** |
+| 4.1.1 | dez/2026 | Tese Filosofia da Tecnologia; Métis (Noto Serif 300 como única exceção); skill e decks de PPTX refeitos nesta identidade; SEO e llms-full.txt |
