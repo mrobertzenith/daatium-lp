@@ -64,9 +64,16 @@ Leia `references/brand.md` (tokens e regras) e `references/layouts.md` (tipos de
    exclamações, emojis e preços; nenhuma cor ou fonte aposentada; dados com fonte no rodapé em mono.
 6. Entregar o PPTX. Se pedirem PDF, exportar pelo PowerPoint (fontes instaladas) ou pelo Chrome.
 
+## Logo: sempre completo
+
+Em todo slide, capa, documento ou cabeçalho o logo é **completo**: símbolo (hexágono com núcleo circular) e
+wordmark "DAATIUM" lado a lado, com espaço entre eles de 0,35 da altura do símbolo. Nunca o wordmark sozinho e
+nunca o hexágono sozinho nem desenhado à mão. Use `logo_completo()` da biblioteca. O símbolo isolado só existe
+em espaços quadrados pequenos (favicon e avatar de rede social).
+
 ## Estrutura de cada slide
 
-Topo: wordmark DAATIUM à esquerda, rótulo da seção em mono à direita, filete de 2 px abaixo. Rodapé em mono:
+Topo: logo completo à esquerda, rótulo da seção em mono à direita, filete de 2 px abaixo. Rodapé em mono:
 endereço (ou cliente e "CONFIDENCIAL") à esquerda, número "03 / 18" à direita. Fundo papel por padrão; tinta
 para número, tese, seção e fechamento.
 

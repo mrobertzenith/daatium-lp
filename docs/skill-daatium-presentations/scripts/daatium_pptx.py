@@ -192,13 +192,26 @@ def foto_cortada(s, caminho, x, y, w, h, moldura=True, ancora_y=0.5):
 
 
 # ── estrutura comum ──
+def logo_completo(s, x, y, escuro=False, h=0.34, pt=15):
+    """Logo completo: símbolo (hexágono com núcleo) + wordmark DAATIUM lado a lado.
+    Espaço entre eles = 0,35 da altura do símbolo (manual, seção 5). Nunca o wordmark
+    sozinho em cabeçalhos e capas."""
+    png = os.path.join(ASSETS, "simbolo_papel.png" if escuro else "simbolo_tinta.png")
+    w = h * 600 / 693
+    s.shapes.add_picture(png, Inches(x), Inches(y), width=Inches(w), height=Inches(h))
+    gap = 0.35 * h
+    texto(s, x + w + gap, y, 3, h, "DAATIUM", fonte=MANCHETE, pt=pt,
+          cor=PAPEL if escuro else TINTA, ancora="m", tracking_em=-0.01)
+
+
+
 def moldura_slide(s, rotulo_secao="", n=None, total=None, rodape="daatium.com"):
     """Topo: filete 2 px, wordmark à esquerda, rótulo da seção em mono à direita.
     Rodapé em mono."""
     escuro = s._fundo == TINTA
     tinta = PAPEL if escuro else TINTA
     suave = NEU_ESC if escuro else NEU
-    texto(s, MX, 0.38, 3, 0.3, "DAATIUM", fonte=MANCHETE, pt=13, cor=tinta, tracking_em=-0.01)
+    logo_completo(s, MX, 0.28, escuro)
     if rotulo_secao:
         rotulo(s, LARGURA - MX - 6, 0.41, 6, rotulo_secao, cor=suave, pt=10, alinha="r")
     filete(s, MX, 0.78, LARGURA - 2 * MX, cor=tinta)

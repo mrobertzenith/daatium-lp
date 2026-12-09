@@ -1,6 +1,6 @@
 # Tipos de slide (13,333 x 7,5 pol, margem lateral 0,75)
 
-Todos têm o topo padrão: wordmark à esquerda (y 0,38), rótulo mono da seção à direita, filete de 2 px em y 0,78.
+Todos têm o topo padrão: logo completo (símbolo + wordmark) à esquerda (y 0,28, altura 0,34), rótulo mono da seção à direita, filete de 2 px em y 0,78.
 Rodapé em y 6,95: endereço ou "CONFIDENCIAL" à esquerda, "NN / TT" à direita.
 
 | Função | Fundo | Conteúdo |
