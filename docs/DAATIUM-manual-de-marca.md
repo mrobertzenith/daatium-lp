@@ -175,7 +175,7 @@ Princípio: todo material é um recorte do site. Mesmas fontes, mesma paleta, me
 Mesma lógica do site: capa em manchete, uma página por tema, página de números, página de palco. A versão vigente (`palestras.pdf`, 11 páginas) é gerada por `docs/portfolio/build.py` a partir do conteúdo do site.
 
 ### 10.3 OG e redes sociais
-- OG: 1200 x 630, fundo papel, manchete em Archivo 900 expandida caixa alta, bloco cobalto no último termo, faixa tinta inferior com a linha de superfícies em mono. Arquivo vigente: `assets/og-daatium-archivo.png`. Ao alterar, renomear.
+- OG (`assets/og-daatium-archivo_v2.png`, fonte em `docs/og/og.html`): 1200 x 630, fundo papel, logo completo no topo à esquerda, manchete em Archivo 900 expandida caixa alta, bloco cobalto no último termo, faixa tinta inferior com a linha de superfícies em mono. Arquivo vigente: `assets/og-daatium-archivo.png`. Ao alterar, renomear.
 - LinkedIn (capa e avatar): avatar usa o símbolo em papel sobre tinta; capa segue a manchete.
 
 ### 10.4 E-mail e assinatura
